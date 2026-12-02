@@ -388,6 +388,14 @@
 <p style="max-width:1100px;margin:14px auto 0;padding:0 20px;font-size:12.5px;line-height:1.5;color:var(--quiet);text-align:center">Tallihaus is for organizing and planning. Estimates may be wrong, and nothing here is financial, tax, legal, real estate, appraisal or inspection advice. The tour checklist is not a home inspection, and Find a Pro listings aren't vetted or endorsed. See the <a href="terms.html">Terms of Use</a>.</p>
 </footer>
 
+<script>
+// Counts taps on App Store links as GoatCounter events ("app-store-tap" / "launch26-tap"), with the page they came from.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
+  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  window.goatcounter.count({ path: a.href.indexOf('LAUNCH26') > -1 ? 'launch26-tap' : 'app-store-tap', title: 'From ' + location.pathname, event: true });
+});
+</script>
 <script data-goatcounter="https://tallihaus.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

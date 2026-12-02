@@ -68,6 +68,14 @@
   </div>
 <p class="fineprint">Brand names belong to their owners. Tallihaus isn't affiliated with any manufacturer, lender or agency named here. Serial codes change over the years, so treat any date you work out as an estimate and go by a date printed on the label if there is one. Nothing here is financial, tax or legal advice.</p>
 </footer>
+<script>
+// Counts taps on App Store links as GoatCounter events ("app-store-tap" / "launch26-tap"), with the page they came from.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
+  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  window.goatcounter.count({ path: a.href.indexOf('LAUNCH26') > -1 ? 'launch26-tap' : 'app-store-tap', title: 'From ' + location.pathname, event: true });
+});
+</script>
 <script data-goatcounter="https://tallihaus.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
