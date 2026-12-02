@@ -254,3 +254,31 @@ section.features { padding: 40px 0 20px; }
   .stack .float-grid { width: 190px; left: 50%; margin-left: -230px; bottom: -10px; }
 }
 @media (max-width: 520px) { .stack .float-grid { display: none; } }
+
+/* Homepage: what it does, founder note, bottom Get bar on phones */
+.home-what { padding-bottom: 20px; }
+.home-what .section-head { margin-bottom: 0; }
+.home-what .inline-grid { margin-top: 22px; border-radius: 16px; border: 1px solid var(--line); box-shadow: 0 10px 26px rgba(0,0,0,0.08); max-width: 440px; }
+.mid-cta { text-align: center; padding: 34px 0 40px; }
+.mid-cta p { color: var(--quiet); font-size: 15px; margin: 12px 0 0; }
+.founder { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.founder figure { max-width: 720px; margin: 0 auto; padding: 56px 0; text-align: center; }
+.founder blockquote { margin: 0; font: 600 clamp(22px, 3vw, 28px)/1.35 var(--rounded); letter-spacing: -0.01em; text-wrap: balance; }
+.founder figcaption { margin-top: 16px; color: var(--quiet); font-size: 15px; }
+.sticky-get { display: none; }
+@media (max-width: 760px) {
+  .sticky-get { display: flex; align-items: center; gap: 12px; position: fixed; z-index: 20; left: 12px; right: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px)); padding: 10px 12px; border-radius: 18px; color: var(--ink);
+    background: color-mix(in srgb, var(--surface) 92%, transparent); border: 1px solid var(--line);
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+    transform: translateY(150%); transition: transform .25s ease; }
+  .sticky-get.on { transform: none; }
+  .sticky-get:hover { text-decoration: none; }
+  .sticky-get img { width: 40px; height: 40px; border-radius: 10px; }
+  .sticky-get span { display: flex; flex-direction: column; line-height: 1.2; flex: 1; }
+  .sticky-get small { color: var(--quiet); font-size: 13px; }
+  .sticky-get .get { flex: 0 0 auto; background: var(--brand); color: #fff; font-weight: 700; padding: 8px 20px; border-radius: 999px; }
+  .site-footer { padding-bottom: 90px; }
+}
+@media (max-width: 760px) and (prefers-color-scheme: dark) { .sticky-get .get { color: #10241A; } }
+@media (prefers-reduced-motion: reduce) { .sticky-get { transition: none; } }
