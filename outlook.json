@@ -1,55 +1,55 @@
 {
   "format": 1,
-  "asOf": "2026-10-28",
+  "asOf": "2026-12-18",
   "fed": {
-    "targetRange": "3.75–4%",
-    "lastMove": "On October 28, 2026 the Fed held its target rate at 3.75–4%, after raising it in September. Two of the twelve voting members wanted another 0.25% increase.",
-    "outlook": "With inflation still elevated and the economy growing strongly, the Fed says it will wait for more information before its next move. Markets expect a 0.25% increase in December.",
-    "nextMeeting": "2026-12-09"
+    "targetRange": "4–4.25%",
+    "lastMove": "On December 9, 2026 the Fed raised its target rate by 0.25% to 4–4.25%, its second increase this year after September. All twelve voting members agreed.",
+    "outlook": "Inflation is still elevated and the economy is growing strongly. The Fed's own projections point to about one more 0.25% increase in 2027, with rates ending next year near 4.6%.",
+    "nextMeeting": "2027-01-27"
   },
   "forecasts": [
     {
       "source": "Fannie Mae",
-      "published": "October 2026",
-      "note": "Raised sharply from September as inflation and bond yields climbed.",
+      "published": "December 2026",
+      "note": "Lowered from October: rates averaging about 7.2% next year, easing only slightly by late 2027.",
       "points": [
-        { "label": "Q4 2026", "date": "2026-11-15", "rate": 7.4 },
-        { "label": "Q1 2027", "date": "2027-02-15", "rate": 7.5 },
-        { "label": "Q2 2027", "date": "2027-05-15", "rate": 7.5 }
+        { "label": "Q4 2026", "date": "2026-11-15", "rate": 7.2 },
+        { "label": "Q2 2027", "date": "2027-05-15", "rate": 7.2 },
+        { "label": "Q4 2027", "date": "2027-11-15", "rate": 7.1 }
       ]
     },
     {
       "source": "Mortgage Bankers Association",
-      "published": "October 2026",
+      "published": "Fall 2026",
       "note": "Expects rates to stay above 7% through 2027.",
       "points": [
-        { "label": "Q4 2026", "date": "2026-11-15", "rate": 7.3 }
+        { "label": "Q4 2026", "date": "2026-11-15", "rate": 7.3 },
+        { "label": "Q4 2027", "date": "2027-11-15", "rate": 7.1 }
       ]
     }
   ],
-  "aboveForecastNote": "Rates today are above these forecasts. Expect forecasters to raise them in their next updates.",
   "scenarios": [
     {
-      "name": "Fed raises in December",
-      "explanation": "The Fed raises again in December and signals more. Mortgage rates tend to drift up when that's expected: about +0.3% over six months.",
+      "name": "Fed keeps raising",
+      "explanation": "Inflation stays stubborn and the Fed raises again early in 2027. Mortgage rates tend to drift up when that's expected: about +0.3% over six months.",
       "change": 0.3
     },
     {
-      "name": "Fed holds steady",
-      "explanation": "The Fed holds through the winter. Rates stay close to where they are today, easing slightly as the pause becomes clear.",
+      "name": "Fed holds after December",
+      "explanation": "The Fed pauses through the winter. Rates stay close to where they are today, easing slightly as the pause becomes clear.",
       "change": -0.1
     },
     {
       "name": "Inflation cools",
-      "explanation": "Inflation falls faster than expected and bond yields ease. Rates move back toward 7%.",
+      "explanation": "Inflation falls faster than expected, as the Fed projects for 2027, and bond yields ease. Rates move back toward 7%.",
       "ceiling": 7.0
     }
   ],
   "sources": [
     { "name": "Freddie Mac Primary Mortgage Market Survey", "detail": "Weekly average 30- and 15-year fixed rates (live, via FRED)", "url": "https://www.freddiemac.com/pmms" },
     { "name": "FRED, Federal Reserve Bank of St. Louis", "detail": "Series MORTGAGE30US and MORTGAGE15US", "url": "https://fred.stlouisfed.org/series/MORTGAGE30US" },
-    { "name": "Fannie Mae Housing Forecast", "detail": "October 2026", "url": "https://www.fanniemae.com/research-and-insights/forecast" },
-    { "name": "Mortgage Bankers Association Forecast", "detail": "October 2026", "url": "https://www.mba.org/news-and-research/newsroom/news/2026/10/11/mba-forecast--mortgage-originations-to-decrease-5-percent-in-2027-as-mortgage-rates-remain-above-7-percent" },
-    { "name": "Federal Reserve FOMC statements", "detail": "October 28, 2026 decision", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm" }
+    { "name": "Fannie Mae Housing Forecast", "detail": "December 2026", "url": "https://www.fanniemae.com/research-and-insights/forecast" },
+    { "name": "Mortgage Bankers Association Forecast", "detail": "Fall 2026", "url": "https://www.mba.org/news-and-research/forecasts-and-commentary" },
+    { "name": "Federal Reserve FOMC statements", "detail": "December 9, 2026 decision and projections", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" }
   ]
 }
