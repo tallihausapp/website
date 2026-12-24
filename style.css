@@ -254,3 +254,19 @@ section.features { padding: 40px 0 20px; }
   .stack .float-grid { width: 190px; left: 50%; margin-left: -230px; bottom: -10px; }
 }
 @media (max-width: 520px) { .stack .float-grid { display: none; } }
+
+/* Phones: show the app on the first screen, the way the Mac layout does. */
+@media (max-width: 600px) {
+  .hero .wrap, .page-hero .wrap { padding-top: 34px; gap: 26px; }
+  .hero h1, .page-hero h1 { font-size: 31px; line-height: 1.1; text-wrap: balance; }
+  .hero p.lede, .page-hero p.lede { font-size: 17px; line-height: 1.42; margin: 12px auto 18px; }
+  .hero .cta .btn-ghost, .page-hero .cta .btn-ghost { display: none; }
+  .hero p.lede { display: none; }
+  .hero .cta { margin-top: 20px; }
+  .hero .note, .page-hero .note { font-size: 13px; line-height: 1.4; margin-top: 10px; }
+  .hero .note .more, .page-hero .note .more { display: none; }
+  .phone-col.stack { min-height: 0; }
+  .stack .phone.front { width: 62vw; margin-bottom: -40px; transform: translateX(-9vw); }
+  .stack .phone.back { display: block; width: 50vw; right: -9vw; bottom: auto; top: 44px; }
+  .stack .float-grid { display: block; width: 46vw; left: -3vw; margin-left: 0; bottom: 26px; }
+}
